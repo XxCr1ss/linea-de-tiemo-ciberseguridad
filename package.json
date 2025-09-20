@@ -1,0 +1,17 @@
+{
+  "name": "linea-de-tiempo",
+  "version": "1.0.0",
+  "main": "index.html",
+  "scripts": {
+    "dev": "node live-server.js",
+    "build": "echo 'No build step required'",
+    "start": "node live-server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Línea de tiempo de ataques cibernéticos en Colombia",
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
